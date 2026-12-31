@@ -1,6 +1,6 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "sha256": "718dc7432b0b5b24c6bd9fdf326ca8920ed4134df99e4ae4c02afc05b729d9ea",
-  "notes": "Removed the Finish eating alarm."
+  "code": 7,
+  "name": "1.6",
+  "sha256": "3fd0254ebdef40969994115988c36898735a7ea707b152aea9689c0ba100a570",
+  "notes": "Pause your alarms, answer one question at night, and see your days as green and red ticks."
 }
