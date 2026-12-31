@@ -1,6 +1,6 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "sha256": "320ef3e63247a9ef432d1c5dbc2d0cfbb4e176d8f06576d572c56c14be8b3cf3",
-  "notes": "Choose your own alarm sound from any audio file on your phone."
+  "code": 6,
+  "name": "1.5",
+  "sha256": "718dc7432b0b5b24c6bd9fdf326ca8920ed4134df99e4ae4c02afc05b729d9ea",
+  "notes": "Removed the Finish eating alarm."
 }
