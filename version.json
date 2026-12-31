@@ -1,6 +1,6 @@
 {
-  "code": 4,
-  "name": "1.3",
-  "sha256": "4c95718b56534a4ff631d0dfb5122a05a0c212b6b727f1017643bf9ccb97093e",
-  "notes": "A simpler alarm screen: the artwork, what to do, and one button."
+  "code": 5,
+  "name": "1.4",
+  "sha256": "320ef3e63247a9ef432d1c5dbc2d0cfbb4e176d8f06576d572c56c14be8b3cf3",
+  "notes": "Choose your own alarm sound from any audio file on your phone."
 }
