@@ -1,6 +1,6 @@
 {
-  "code": 2,
-  "name": "1.1",
-  "sha256": "29a9487f52b6feb7fbf44402fc8edb0d118b94c364b492337a20940f872fb38b",
-  "notes": "Temple gong sound. The alarm fills the screen over any app, and a volume or power button stops it."
+  "code": 3,
+  "name": "1.2",
+  "sha256": "60979ab30e9fe8fa256c34fd3889807d3425f617e86aa41f0c3756aa052376cd",
+  "notes": "Shows over the lock screen on Xiaomi phones, once you allow it in the red boxes."
 }
